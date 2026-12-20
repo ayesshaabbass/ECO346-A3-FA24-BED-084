@@ -8,7 +8,7 @@
 
 ### 1.1 Reading, reshaping and removing the aggregates
 
-The raw file was read with its four note lines skipped, and reshaped from one column per year to one row per country-year (17,556 rows). It was joined to the metadata file on the country code: 17,490 of the 17,556 rows matched. The only unmatched code was INX ("Not classified"), which is not an economy. Aggregates have no Region and were removed.
+The raw file was read with its four note lines skipped, and reshaped from one column per year to one row per country-year (17,556 rows). It was joined to the metadata file on the country code: 17,490 of the 17,556 rows matched. The only unmatched code was INX (Not classified), which is not an economy. Aggregates have no Region and were removed.
 
 - Economies remaining: 217
 - Economies with a value for 2023: 174
@@ -93,5 +93,6 @@ The midpoint must be zero because the sign carries the message: red marks a fall
 ---
 
 ## Bonus
+**Dorling cartogram**
 
-
+My Question 1 map draws countries by land area so Russia, Canada and Brazil dominate while populous countries with little land are hard to see. The cartogram sizes circles by population: India and China are the biggest. It shows that large circles such as China (0.12% of GDP) and the USA (0.03%) are pale while Pakistan (7.88%) and Bangladesh (5.05%) are dark which shows many people live in high-remittance countries, which the land-area map hides.
